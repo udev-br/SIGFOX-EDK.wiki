@@ -12,7 +12,7 @@ To properly use the analog input with the DS18B20 Temperature Sensor, the EDK ha
 | fnDS18B20_Measure_Start_Callback_Mode() | Begins a new temperature measurement, in _callback mode_. | None | __bool__<sup><a name="3ds18b20up">[3](#3ds18b20)</a></sup> |
 | fnDS18B20_Measure_Done_Callback() | This function gets called automatically after a measurement in _callback mode_ is finished. | None | None |
 | fnDS18B20_Get_Data_Pointer(_uint8_t_ __u8_channel__) | Returns a _const_ pointer to the struct that has all the raw data obtained, in the probe corresponding to __u8_channel__. Check the header for info on the struct. | __u8_channel__: Channel of the probe corresponding to the data pointer.<sup><a name="4ds18b20up">[4](#4ds18b20)</a></sup> | _const_ __st_ds18b20_data_t*__ |
-| fnDS18B20_Get_Temperature(_uint8_t_ __u8_channel__) | Returns a _float_ in proper temperature format, in degrees Celsius. | None | __float__ |
+| fnDS18B20_Get_Temperature(_uint8_t_ __u8_channel__) | Returns a _float_ in proper temperature format, in degrees Celsius. | __u8_channel__: Channel of the probe corresponding to the data pointer.<sup><a name="4ds18b20up">[4](#4ds18b20)</a></sup> | __float__ |
 
 <sup><a name="1ds18b20">[1](#1ds18b20up)</a></sup><sub>It is possible to connect multiple DS18B20 probes at once, in parallel. The platform can handle up to 8 probes.</sub>
 <br><sup><a name="2ds18b20">[2](#2ds18b20up)</a></sup><sub>Returns __true__ when it ends without errors.</sub>
