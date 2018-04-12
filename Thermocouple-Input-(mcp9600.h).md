@@ -23,3 +23,5 @@ The <b>pst_mcp9600_config</b> struct contains four (4) enumerations with paramet
 | en_thermocouple_type | Type of thermocouple used. | MCP9600_TYPE_K<br>MCP9600_TYPE_J<br>MCP9600_TYPE_T<br>MCP9600_TYPE_N<br>MCP9600_TYPE_S<br>MCP9600_TYPE_E<br>MCP9600_TYPE_B<br>MCP9600_TYPE_R |
 
 Check our <b>Thermocouple Example</b> for an example of how to set these parameters.
+
+_Be aware that not all EDK models include the 6-axis sensor. Please check which version you require prior to purchasing._
