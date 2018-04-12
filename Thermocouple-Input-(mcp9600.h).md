@@ -24,4 +24,4 @@ The <b>pst_mcp9600_config</b> struct contains four (4) enumerations with paramet
 
 Check our <b>Thermocouple Example</b> for an example of how to set these parameters.
 
-_Be aware that not all EDK models include the 6-axis sensor. Please check which version you require prior to purchasing._
+_Please be aware that not all EDK models include the Thermocouple controller and its input connectors. Please check which version you require prior to purchasing._
